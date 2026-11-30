@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Designers.EventConditionActionSystem.Actions;
 using Kingmaker.Designers.EventConditionActionSystem.Conditions;
@@ -24,6 +24,7 @@ using TabletopTweaks.Core.Utilities;
 using static MicroscopicContentExpansion.Utils.ActionFlow;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class SmiteGood
 {
 

@@ -1,9 +1,10 @@
-﻿using Kingmaker.Blueprints.Classes;
+using Kingmaker.Blueprints.Classes;
 using Kingmaker.Designers.Mechanics.Facts;
 using Kingmaker.EntitySystem.Stats;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class UnholyResilience
 {
     public static void AddUnholyResilience()

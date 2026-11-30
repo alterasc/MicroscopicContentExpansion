@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Localization.Shared;
@@ -9,6 +9,7 @@ using MicroscopicContentExpansion.NewComponents;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Classes;
+
 internal class CrusaderLegionBlessing
 {
     internal static void Add()

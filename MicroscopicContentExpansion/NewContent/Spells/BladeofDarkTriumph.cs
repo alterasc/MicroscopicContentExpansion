@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.UnitLogic.Abilities;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
@@ -13,6 +13,7 @@ using TabletopTweaks.Core.Utilities;
 using static TabletopTweaks.Core.Utilities.SpellTools;
 
 namespace MicroscopicContentExpansion.NewContent.Spells;
+
 internal class BladeofDarkTriumph
 {
     public static BlueprintAbilityReference AddBladeofDarkTriumph()

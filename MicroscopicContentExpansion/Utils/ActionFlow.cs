@@ -1,7 +1,8 @@
-﻿using Kingmaker.ElementsSystem;
+using Kingmaker.ElementsSystem;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.Utils;
+
 public static class ActionFlow
 {
 

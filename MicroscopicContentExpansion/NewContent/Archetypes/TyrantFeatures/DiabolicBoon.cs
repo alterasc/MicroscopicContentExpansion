@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Selection;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
@@ -9,6 +9,7 @@ using Kingmaker.UnitLogic.Mechanics;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.TyrantFeatures;
+
 internal class DiabolicBoon
 {
     const string NAME = "Diabolic Boon";

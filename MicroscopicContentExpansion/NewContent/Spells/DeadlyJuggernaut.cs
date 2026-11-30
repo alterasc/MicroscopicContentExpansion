@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Prerequisites;
 using Kingmaker.Blueprints.Classes.Selection;
@@ -21,6 +21,7 @@ using TabletopTweaks.Core.Utilities;
 using static TabletopTweaks.Core.Utilities.SpellTools;
 
 namespace MicroscopicContentExpansion.NewContent.Spells;
+
 internal class DeadlyJuggernaut
 {
     public static BlueprintAbilityReference AddDeadlyJuggernaut()

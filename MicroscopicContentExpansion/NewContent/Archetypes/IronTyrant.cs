@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Selection;
 using Kingmaker.Designers.Mechanics.Buffs;
@@ -8,6 +8,7 @@ using MicroscopicContentExpansion.NewContent.Archetypes.IronTyrantFeatures;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes;
+
 internal class IronTyrant
 {
     private const string NAME = "Iron Tyrant";

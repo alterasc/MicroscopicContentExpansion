@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Blueprints.Facts;
@@ -22,6 +22,7 @@ using UnityEngine;
 using static MicroscopicContentExpansion.Utils.ActionFlow;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class TouchofCorruption
 {
     private const string NAME = "Touch of Corruption";

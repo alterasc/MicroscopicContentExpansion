@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using Kingmaker.Blueprints.JsonSystem;
 using MicroscopicContentExpansion.NewContent.Classes;
 using MicroscopicContentExpansion.NewContent.Feats;
@@ -9,6 +9,7 @@ using MicroscopicContentExpansion.RebalancedContent.MythicFeats;
 using MicroscopicContentExpansion.RebalancedContent.ZenArcherArchetype;
 
 namespace MicroscopicContentExpansion;
+
 [HarmonyPatch(typeof(BlueprintsCache), nameof(BlueprintsCache.Init))]
 internal class BlueprintInitLoader
 {

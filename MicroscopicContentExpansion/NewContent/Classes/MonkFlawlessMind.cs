@@ -1,10 +1,11 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Designers.Mechanics.Facts;
 using TabletopTweaks.Core.Utilities;
 
 
 namespace MicroscopicContentExpansion.NewContent.Classes;
+
 internal class MonkFlawlessMind
 {
     internal static void AddFlawlessMind()

@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Selection;
 using Kingmaker.Blueprints.TurnBasedModifiers;
@@ -17,6 +17,7 @@ using MicroscopicContentExpansion.NewComponents;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Classes;
+
 internal class MonkStyleStrikeFlyingKick
 {
     internal static void AddFlyingKick()

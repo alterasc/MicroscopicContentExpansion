@@ -1,7 +1,8 @@
-﻿using TabletopTweaks.Core.UMMTools;
+using TabletopTweaks.Core.UMMTools;
 using UnityModManagerNet;
 
 namespace MicroscopicContentExpansion;
+
 internal static class UMMSettingsUI
 {
     private static int selectedTab;

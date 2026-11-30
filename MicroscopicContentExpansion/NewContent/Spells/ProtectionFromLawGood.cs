@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Craft;
 using Kingmaker.UnitLogic.Abilities;
@@ -8,6 +8,7 @@ using Kingmaker.Utility;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Spells;
+
 internal class ProtectionFromLawGood
 {
     public static BlueprintAbilityReference AddProtectionFromLawGood()

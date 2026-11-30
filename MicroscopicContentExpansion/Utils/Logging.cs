@@ -1,8 +1,9 @@
-﻿using Kingmaker.UI.Models.Log.CombatLog_ThreadSystem;
+using Kingmaker.UI.Models.Log.CombatLog_ThreadSystem;
 using Kingmaker.UI.Models.Log.CombatLog_ThreadSystem.LogThreads.Common;
 using UnityEngine;
 
 namespace MicroscopicContentExpansion.Utils;
+
 public static class Logging
 {
     public static void CombatLog(string msg)

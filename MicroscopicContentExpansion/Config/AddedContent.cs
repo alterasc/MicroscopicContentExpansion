@@ -1,6 +1,7 @@
-﻿using TabletopTweaks.Core.Config;
+using TabletopTweaks.Core.Config;
 
 namespace MicroscopicContentExpansion.Config;
+
 public class AddedContent : IUpdatableSettings
 {
     public bool NewSettingsOffByDefault = false;

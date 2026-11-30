@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Items.Ecnchantments;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.EntitySystem.Entities;
@@ -14,6 +14,7 @@ using UnityEngine;
 using UnityEngine.Serialization;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("b0880fc55e33413db74fe74d0f4ef3aa")]
 public class ContextActionArmorEnchantPoolMCE : ContextAction
 {

@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Prerequisites;
 using Kingmaker.Blueprints.Classes.Spells;
@@ -26,6 +26,7 @@ using TabletopTweaks.Core.Utilities;
 using static MicroscopicContentExpansion.Utils.ActionFlow;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class ChannelNegativeEnergy
 {
     private const string NAME = "Channel Negative Energy";

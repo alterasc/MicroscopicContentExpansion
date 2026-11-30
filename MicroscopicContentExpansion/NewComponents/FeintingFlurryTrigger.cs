@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.ElementsSystem;
 using Kingmaker.EntitySystem;
 using Kingmaker.EntitySystem.Entities;
@@ -9,6 +9,7 @@ using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Mechanics;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 internal class FeintingFlurryTrigger : EntityFactComponentDelegate,
     IInitiatorRulebookHandler<RuleAttackWithWeapon>,
     IRulebookHandler<RuleAttackWithWeapon>,

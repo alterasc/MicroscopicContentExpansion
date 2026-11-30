@@ -1,4 +1,4 @@
-﻿using Kingmaker.UnitLogic;
+using Kingmaker.UnitLogic;
 
 namespace MicroscopicContentExpansion.NewComponents;
 

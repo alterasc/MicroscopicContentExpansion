@@ -1,10 +1,11 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.UnitLogic.FactLogic;
 using TabletopTweaks.Core.Utilities;
 
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class AntipaladinAlignmentRestriction
 {
     internal static void AddAntipaladinAlignmentRestriction()

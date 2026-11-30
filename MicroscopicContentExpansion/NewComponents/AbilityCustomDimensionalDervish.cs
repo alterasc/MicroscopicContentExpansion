@@ -1,4 +1,4 @@
-﻿using Kingmaker;
+using Kingmaker;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.EntitySystem.Entities;
 using Kingmaker.Items.Slots;
@@ -12,6 +12,7 @@ using Kingmaker.Utility;
 using UnityEngine;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("3eda209f2af8431ab8093f6ceb4e73e8")]
 internal class AbilityCustomDimensionalDervish : AbilityCustomLogic
 {

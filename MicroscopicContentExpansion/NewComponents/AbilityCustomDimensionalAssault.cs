@@ -1,4 +1,4 @@
-﻿using Kingmaker;
+using Kingmaker;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.Blueprints.Root;
 using Kingmaker.UnitLogic;
@@ -9,6 +9,7 @@ using Kingmaker.Utility;
 using UnityEngine;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("29cfc39737054920bdef50529a521699")]
 internal class AbilityCustomDimensionalAssault : AbilityCustomLogic
 {

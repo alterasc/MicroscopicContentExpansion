@@ -1,10 +1,11 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.UnitLogic.FactLogic;
 using TabletopTweaks.Core.Utilities;
 
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.TyrantFeatures;
+
 internal class TyrantAlignmentRestriction
 {
 

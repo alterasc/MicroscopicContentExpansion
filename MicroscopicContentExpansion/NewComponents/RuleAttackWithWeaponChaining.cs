@@ -1,4 +1,4 @@
-﻿using JetBrains.Annotations;
+using JetBrains.Annotations;
 using Kingmaker;
 using Kingmaker.Armies.TacticalCombat;
 using Kingmaker.Blueprints;
@@ -15,6 +15,7 @@ using Kingmaker.UnitLogic.Parts;
 using Kingmaker.Utility;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("a3477f19abb04c9ab98337f9e31d0392")]
 class RuleAttackWithWeaponChaining : RuleAttackWithWeapon
 {

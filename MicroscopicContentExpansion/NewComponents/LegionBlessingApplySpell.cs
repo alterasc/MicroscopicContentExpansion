@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.Controllers.Optimization;
 using Kingmaker.EntitySystem.Entities;
@@ -12,6 +12,7 @@ using Kingmaker.UnitLogic.Abilities.Components;
 using Kingmaker.Utility;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("c184044ab8934085bc7ed8eded0ddb4c")]
 public class LegionBlessingApplySpell :
 UnitFactComponentDelegate,

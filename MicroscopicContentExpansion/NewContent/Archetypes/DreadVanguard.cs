@@ -1,9 +1,10 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using MicroscopicContentExpansion.NewContent.Archetypes.DreadVanguardFeatures;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes;
+
 internal class DreadVanguard
 {
     private const string NAME = "Dread Vanguard";

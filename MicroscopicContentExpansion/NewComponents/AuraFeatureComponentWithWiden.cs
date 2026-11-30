@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Facts;
 using Kingmaker.Blueprints.JsonSystem;
 using Kingmaker.Designers.Mechanics.Facts;
@@ -9,6 +9,7 @@ using Kingmaker.UnitLogic;
 using Kingmaker.UnitLogic.Buffs.Blueprints;
 
 namespace MicroscopicContentExpansion.NewComponents;
+
 [TypeId("42a0a56bec4a47df89aa6e8b7ddd8157")]
 [AllowedOn(typeof(BlueprintUnitFact), false)]
 [AllowMultipleComponents]

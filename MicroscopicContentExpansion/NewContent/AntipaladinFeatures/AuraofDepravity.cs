@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Designers.Mechanics.Facts;
@@ -11,6 +11,7 @@ using MicroscopicContentExpansion.Utils;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class AuraofDepravity
 {
     private const string NAME = "Aura of Depravity";

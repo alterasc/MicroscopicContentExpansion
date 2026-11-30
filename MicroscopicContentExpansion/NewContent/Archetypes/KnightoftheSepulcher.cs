@@ -1,9 +1,10 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using MicroscopicContentExpansion.NewContent.Archetypes.KnightoftheSepulcherFeatures;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes;
+
 internal class KnightoftheSepulcher
 {
     private const string NAME = "Knight of the Sepulcher";

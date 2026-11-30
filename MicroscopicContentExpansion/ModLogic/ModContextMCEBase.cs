@@ -1,10 +1,11 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using MicroscopicContentExpansion.Config;
 using TabletopTweaks.Core.ModLogic;
 using TabletopTweaks.Core.Utilities;
 using static UnityModManagerNet.UnityModManager;
 
 namespace MicroscopicContentExpansion.ModLogic;
+
 public class ModContextMCEBase : ModContextBase
 {
     public AddedContent AddedContent;

@@ -1,4 +1,4 @@
-﻿global using static MicroscopicContentExpansion.Globals;
+global using static MicroscopicContentExpansion.Globals;
 global using static MicroscopicContentExpansion.Main;
 using HarmonyLib;
 using MicroscopicContentExpansion.ModLogic;

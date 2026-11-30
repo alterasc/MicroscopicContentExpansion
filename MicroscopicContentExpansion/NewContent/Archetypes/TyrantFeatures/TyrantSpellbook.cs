@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Prerequisites;
 using Kingmaker.Blueprints.Classes.Selection;
@@ -10,6 +10,7 @@ using TabletopTweaks.Core.Utilities;
 using static Kingmaker.Blueprints.Classes.BlueprintProgression;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.TyrantFeatures;
+
 internal class TyrantSpellbook
 {
 

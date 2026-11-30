@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Selection;
 using Kingmaker.Designers.Mechanics.Facts;
@@ -22,6 +22,7 @@ using TabletopTweaks.Core.Utilities;
 using static Kingmaker.Blueprints.BlueprintAbilityResource;
 
 namespace MicroscopicContentExpansion.NewContent.AntipaladinFeatures;
+
 internal class FiendishBoon
 {
     const string NAME = "Fiendish Boon";

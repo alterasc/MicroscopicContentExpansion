@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Prerequisites;
 using Kingmaker.EntitySystem.Stats;
@@ -6,6 +6,7 @@ using MicroscopicContentExpansion.NewContent.Archetypes.TyrantFeatures;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes;
+
 internal class Tyrant
 {
     private const string NAME = "Tyrant";

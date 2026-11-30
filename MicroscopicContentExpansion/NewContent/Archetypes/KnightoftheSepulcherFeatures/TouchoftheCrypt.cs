@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Designers.Mechanics.Facts;
@@ -8,6 +8,7 @@ using TabletopTweaks.Core.Utilities;
 
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.KnightoftheSepulcherFeatures;
+
 internal class TouchoftheCrypt
 {
     internal static BlueprintFeatureReference AddTouchoftheCrypt()

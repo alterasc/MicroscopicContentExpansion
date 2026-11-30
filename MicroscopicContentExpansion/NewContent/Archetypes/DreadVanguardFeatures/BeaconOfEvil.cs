@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.Blueprints.Classes.Spells;
 using Kingmaker.Designers.EventConditionActionSystem.Actions;
@@ -22,6 +22,7 @@ using static MicroscopicContentExpansion.Utils.ActionFlow;
 
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.DreadVanguardFeatures;
+
 internal class BeaconOfEvil
 {
     const string NAME = "Beacon of Evil";

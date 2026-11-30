@@ -1,10 +1,11 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
 using TabletopTweaks.Core.Utilities;
 
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.DreadVanguardFeatures;
+
 internal class BeaconOfEvil20
 {
     const string NAME = "Beacon of Evil";

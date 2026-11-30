@@ -1,4 +1,4 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.ResourceLinks;
 using Kingmaker.UnitLogic.Abilities.Blueprints;
 using Kingmaker.UnitLogic.Abilities.Components.AreaEffects;
@@ -8,6 +8,7 @@ using Kingmaker.Utility;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.Utils;
+
 internal class AuraUtils
 {
 

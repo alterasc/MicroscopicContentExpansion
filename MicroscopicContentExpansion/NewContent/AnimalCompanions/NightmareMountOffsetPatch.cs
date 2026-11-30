@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using Kingmaker.Blueprints.Root;
 using Kingmaker.Modding;
 using Kingmaker.View;

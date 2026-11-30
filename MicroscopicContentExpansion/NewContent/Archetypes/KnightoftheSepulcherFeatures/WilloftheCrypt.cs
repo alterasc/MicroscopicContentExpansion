@@ -1,8 +1,9 @@
-﻿using Kingmaker.Blueprints;
+using Kingmaker.Blueprints;
 using Kingmaker.Blueprints.Classes;
 using TabletopTweaks.Core.Utilities;
 
 namespace MicroscopicContentExpansion.NewContent.Archetypes.KnightoftheSepulcherFeatures;
+
 internal class WilloftheCrypt
 {
 
