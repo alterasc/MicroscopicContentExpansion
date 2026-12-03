@@ -1,6 +1,9 @@
 # Remove the line below if you want to inherit .editorconfig settings from higher directories
 root = true
 
+[*]
+charset = utf-8
+
 # C# files
 [*.cs]
 
@@ -80,6 +83,19 @@ dotnet_code_quality_unused_parameters = all
 
 # Suppression preferences
 dotnet_remove_unnecessary_suppression_exclusions = none
+
+# Unused code
+dotnet_diagnostic.IDE0051.severity = warning # Private member is unused
+dotnet_diagnostic.IDE0052.severity = warning # Private member is never read
+dotnet_diagnostic.IDE0005.severity = warning # unnecessary using directives
+dotnet_diagnostic.IDE0079.severity = warning # Suppression is unnecessary
+dotnet_diagnostic.IDE0059.severity = warning # Value assigned is never used
+
+# IDE0028: Simplify collection initialization
+dotnet_diagnostic.IDE0028.severity = none
+
+# IDE0306: Simplify collection initialization
+dotnet_diagnostic.IDE0306.severity = none
 
 # New line preferences
 dotnet_style_allow_multiple_blank_lines_experimental = true

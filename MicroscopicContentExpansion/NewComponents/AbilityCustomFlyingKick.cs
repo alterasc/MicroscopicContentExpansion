@@ -106,7 +106,6 @@ public class AbilityCustomFlyingKick : AbilityCustomLogic,
         if (!flurryTarget.State.IsDead)
         {
             var threatHand = caster.GetThreatHandMelee();
-            var list = new List<UnitEntityData> { };
 
             foreach (UnitGroupMemory.UnitInfo enemy in caster.Memory.Enemies)
             {

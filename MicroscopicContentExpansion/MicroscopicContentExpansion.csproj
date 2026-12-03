@@ -13,6 +13,10 @@
 		<ImplicitUsings>enable</ImplicitUsings>
 		<WrathData>$(LocalAppData)Low\Owlcat Games\Pathfinder Wrath Of The Righteous</WrathData>
 	</PropertyGroup>
+	<PropertyGroup Condition="'$(Configuration)' == 'Release'">
+		<EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+		<WarningsAsErrors>$(WarningsAsErrors);IDE0005;IDE0051;IDE0052;IDE0059;IDE0079</WarningsAsErrors>
+	</PropertyGroup>
 	<ItemGroup>
 		<Reference Include="$(WrathInstallDir)\Wrath_Data\Managed\Unity*.dll" Private="false" />
 		<Reference Include="$(WrathInstallDir)\Wrath_Data\Managed\Core*.dll" Private="false" />
