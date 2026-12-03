@@ -2487,10 +2487,10 @@
       "esES": null
     },
     {
-      "Key": "b8c173306f634ac7a3d31fb8a784e107",
+      "Key": "ec7bd12c9ab44ae6817e2a214a05375e",
       "SimpleName": "FlyingKickActivatableAbility.Name",
       "ProcessTemplates": false,
-      "enGB": "Flying Kick - Activate Strike Style",
+      "enGB": "Flying Kick - Activate Style Strike",
       "ruRU": null,
       "deDE": null,
       "frFR": null,
@@ -2498,10 +2498,10 @@
       "esES": null
     },
     {
-      "Key": "ec7bd12c9ab44ae6817e2a214a05375e",
+      "Key": "b8c173306f634ac7a3d31fb8a784e107",
       "SimpleName": "FlyingKickActivatableAbility.Name",
       "ProcessTemplates": false,
-      "enGB": "Flying Kick - Activate Style Strike",
+      "enGB": "Flying Kick - Activate Strike Style",
       "ruRU": null,
       "deDE": null,
       "frFR": null,
@@ -2905,11 +2905,44 @@
       "esES": null
     },
     {
+      "Key": "310ae45a14a941099cbdb1822bd1c4a2",
+      "SimpleName": "IronTyrantFlurryOfSpikes.Description",
+      "ProcessTemplates": true,
+      "enGB": "While wearing medium or heavy armor, you can make one additional attack with your unarmed strikes at your highest attack bonus when making a full attack.",
+      "ruRU": null,
+      "deDE": null,
+      "frFR": null,
+      "zhCN": null,
+      "esES": null
+    },
+    {
+      "Key": "d9f214da2e804cae92b25fffee0a6c9e",
+      "SimpleName": "IronTyrantFlurryOfSpikes.Name",
+      "ProcessTemplates": false,
+      "enGB": "Flurry of Spikes",
+      "ruRU": null,
+      "deDE": null,
+      "frFR": null,
+      "zhCN": null,
+      "esES": null
+    },
+    {
       "Key": "84c79027a1404948b91a9fe49db4dfbf",
       "SimpleName": "IronTyrantIronFist.Description",
       "ProcessTemplates": true,
       "enGB": "At 2nd level, an iron tyrant gains Improved Unarmed Strike as a bonus feat.",
       "ruRU": "На 2 уровне железный тиран получает {g|Encyclopedia:Feat}черту{/g} Мастер кулачного боя в качестве дополнительной черты.",
+      "deDE": null,
+      "frFR": null,
+      "zhCN": null,
+      "esES": null
+    },
+    {
+      "Key": "f55ded3d8c55420e94872d9ac7334a02",
+      "SimpleName": "IronTyrantIronFist.Description",
+      "ProcessTemplates": true,
+      "enGB": "At 2nd level, an iron tyrant gains Improved Unarmed Strike as a bonus feat. His unarmed strikes deal damage as a warpriest's sacred weapon, improving with his antipaladin level: 1d6 at 2nd level, 1d8 at 5th, 1d10 at 10th, 2d6 at 15th, and 2d8 at 20th. If his unarmed strikes already deal more damage from another source, that damage is used instead.",
+      "ruRU": null,
       "deDE": null,
       "frFR": null,
       "zhCN": null,

@@ -17,18 +17,18 @@ internal class IronTyrant
 
     public static void AddIronTyrant()
     {
-        var AntipaladinClass = BlueprintTools.GetModBlueprint<BlueprintCharacterClass>(MCEContext, "AntipaladinClass");
+        var antipaladinClass = BlueprintTools.GetModBlueprint<BlueprintCharacterClass>(MCEContext, "AntipaladinClass");
         var touchOfCorruptionFeature = BlueprintTools.GetModBlueprint<BlueprintFeature>(MCEContext, "AntipaladinTouchOfCorruptionFeature");
         var crueltySelection = BlueprintTools.GetModBlueprint<BlueprintFeature>(MCEContext, "AntipaladinCrueltySelection");
         var channelNegativeEnergy = BlueprintTools.GetModBlueprint<BlueprintFeature>(MCEContext, "AntipaladinChannelNegativeEnergyFeature");
         var fiendishBoon = BlueprintTools.GetModBlueprint<BlueprintFeature>(MCEContext, "AntipaladinFiendishBoonSelection");
 
         var armorShieldCombatFeatSelection = AddArmorShieldCombatFeatSelection();
-        var ironFist = AddIronFist(AntipaladinClass);
+        var ironFist = AddIronFist(antipaladinClass);
         var ironTyrantFiendishBond = IronTyrantArmorBond.AddFiendishBond();
         var unstoppable = AddUnstoppable();
 
-        var IronTyrant = Helpers.CreateBlueprint<BlueprintArchetype>(MCEContext, "IronTyrantArchetype", bp =>
+        var ironTyrant = Helpers.CreateBlueprint<BlueprintArchetype>(MCEContext, "IronTyrantArchetype", bp =>
         {
             bp.LocalizedName = Helpers.CreateString(MCEContext, $"{bp.name}.Name", NAME);
             bp.LocalizedDescription = Helpers.CreateString(MCEContext, $"{bp.name}.Description", DESCRIPTION);
@@ -58,8 +58,11 @@ internal class IronTyrant
             ];
         });
 
-        var Archetypes = AntipaladinClass.m_Archetypes.AppendToArray(IronTyrant.ToReference<BlueprintArchetypeReference>());
-        AntipaladinClass.m_Archetypes = Archetypes;
+        var Archetypes = antipaladinClass.m_Archetypes.AppendToArray(ironTyrant.ToReference<BlueprintArchetypeReference>());
+        antipaladinClass.m_Archetypes = Archetypes;
+
+        var flurryOfSpikes = FlurryOfSpikes.AddFlurryOfSpikes(ironTyrant, antipaladinClass);
+        armorShieldCombatFeatSelection.AddFeatures(flurryOfSpikes);
     }
 
     private static BlueprintFeature AddUnstoppable()

@@ -216,6 +216,7 @@
     "IronTyrantArmorBondSwitchAbility": "c3178c67-db73-41ba-9740-e0d00db22ccd",
     "IronTyrantBonusFeatSelection": "af08a081-2da5-46e3-b260-e3ae482a5540",
     "IronTyrantFiendishBondProgression": "0fd266d9-ed3e-4586-a040-f82b59c2a6f5",
+    "IronTyrantFlurryOfSpikes": "3fd2dcd9-e46f-4289-b947-cdf99c1cbc0a",
     "IronTyrantIronFist": "0474ba9a-eb6f-4a55-967e-0f8c605b8f71",
     "IronTyrantUnstoppable": "484b0afb-13b0-4063-87e6-538f6f111660",
     "KiDeadlyJuggernautAbility": "ca5e47af-f26b-44a9-b39d-bc2f6c48ae73",
@@ -290,6 +291,7 @@
     "SnakeStyleToggleAbility": "611bc4c4-7714-4f67-9957-24fe96a6d355",
     "StartossCometAbility": "94bf22f0-44f6-4e2b-97e6-c93d1b4c4a57",
     "StartossCometFeature": "e29e8ee4-6b5c-4206-9d39-235e0f47bacc",
+    "StartossCometMythicFeature": "24ae7bfe-505e-4e24-9acc-48f8828b7302",
     "StartossShowerFeature": "9f8f5dc3-170d-4cf5-b5ef-80e188e349c0",
     "StartossStyleBuff": "c80de0e7-9f04-416b-9def-1d57095d9186",
     "StartossStyleFeature": "10588b5e-9e59-45f2-8efe-a0c1df3b24f4",
@@ -305,8 +307,7 @@
     "TyrantWeaponBondProgression": "4fe4eedd-8fb6-4f5a-a8d1-67fc746c8b58",
     "WidenAurasAbility": "124b5930-0658-42cd-9dff-7d89d28023b4",
     "WidenAurasBuff": "6d15fa75-daaa-4e00-a013-697dfc494ebf",
-    "ZenArcherCunningArcher": "e7838e6b-0d85-4a82-905b-fc857b3092bf",
-    "StartossCometMythicFeature": "24ae7bfe-505e-4e24-9acc-48f8828b7302"
+    "ZenArcherCunningArcher": "e7838e6b-0d85-4a82-905b-fc857b3092bf"
   },
   "DerivedBlueprintMasters": {},
   "DerivedBlueprints": {},
