@@ -4,6 +4,7 @@ using Kingmaker.Blueprints.Classes.Selection;
 using Kingmaker.Designers.Mechanics.Buffs;
 using Kingmaker.Designers.Mechanics.Facts;
 using Kingmaker.UnitLogic.FactLogic;
+using MicroscopicContentExpansion.NewComponents;
 using MicroscopicContentExpansion.NewContent.Archetypes.IronTyrantFeatures;
 using TabletopTweaks.Core.Utilities;
 
@@ -23,7 +24,7 @@ internal class IronTyrant
         var fiendishBoon = BlueprintTools.GetModBlueprint<BlueprintFeature>(MCEContext, "AntipaladinFiendishBoonSelection");
 
         var armorShieldCombatFeatSelection = AddArmorShieldCombatFeatSelection();
-        var ironFist = AddIronFist();
+        var ironFist = AddIronFist(AntipaladinClass);
         var ironTyrantFiendishBond = IronTyrantArmorBond.AddFiendishBond();
         var unstoppable = AddUnstoppable();
 
@@ -119,30 +120,40 @@ internal class IronTyrant
         };
         BonusFeatSelection.AddFeatures(PossibleFeats);
         //Adding feats from TTT-Base if they exists
-        var ShieldMasterySelection = GetBPRef<BlueprintFeatureReference>("ef38e0fe-68f1-4c88-a9de-acc421455d14");
-        if (!ShieldMasterySelection.IsEmpty())
+        if (IsTTTBasePresent)
         {
-            BonusFeatSelection.AddFeatures(ShieldMasterySelection);
-        }
-        var ArmorMasterySelection = GetBPRef<BlueprintFeatureReference>("4432c1ac-66c7-4a86-9ffb-6fa21d69232f");
-        if (!ArmorMasterySelection.IsEmpty())
-        {
-            BonusFeatSelection.AddFeatures(ArmorMasterySelection);
+            var ShieldMasterySelection = GetBPRef<BlueprintFeatureReference>("ef38e0fe-68f1-4c88-a9de-acc421455d14");
+            if (!ShieldMasterySelection.IsEmpty())
+            {
+                BonusFeatSelection.AddFeatures(ShieldMasterySelection);
+            }
+            var ArmorMasterySelection = GetBPRef<BlueprintFeatureReference>("4432c1ac-66c7-4a86-9ffb-6fa21d69232f");
+            if (!ArmorMasterySelection.IsEmpty())
+            {
+                BonusFeatSelection.AddFeatures(ArmorMasterySelection);
+            }
         }
         return BonusFeatSelection;
     }
 
-    private static BlueprintFeature AddIronFist()
+    private static BlueprintFeature AddIronFist(BlueprintCharacterClass antipaladinClass)
     {
         var IronFist = Helpers.CreateBlueprint<BlueprintFeature>(MCEContext, "IronTyrantIronFist", bp =>
         {
             bp.SetName(MCEContext, "Iron Fist");
-            bp.SetDescription(MCEContext, "At 2nd level, an iron tyrant gains Improved Unarmed Strike as a bonus feat.");
+            bp.SetDescription(MCEContext, "At 2nd level, an iron tyrant gains Improved Unarmed Strike as a bonus feat." +
+                " His unarmed strikes deal damage as a warpriest's sacred weapon, improving with his antipaladin level:" +
+                " 1d6 at 2nd level, 1d8 at 5th, 1d10 at 10th, 2d6 at 15th, and 2d8 at 20th. If his unarmed strikes already" +
+                " deal more damage from another source, that damage is used instead.");
             bp.IsClassFeature = true;
             bp.AddComponent<AddFacts>(c =>
             {
-                var IUS = GetBP<BlueprintFeature>("7812ad3672a4b9a4fb894ea402095167").ToReference<BlueprintUnitFactReference>();
+                var IUS = GetBPRef<BlueprintUnitFactReference>("7812ad3672a4b9a4fb894ea402095167");
                 c.m_Facts = [IUS];
+            });
+            bp.AddComponent<IronTyrantUnarmedDamageProgression>(c =>
+            {
+                c.m_Class = antipaladinClass.ToReference<BlueprintCharacterClassReference>();
             });
         });
 

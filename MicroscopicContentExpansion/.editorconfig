@@ -86,3 +86,6 @@ dotnet_diagnostic.IDE0028.severity = none
 
 # IDE0306: Simplify collection initialization
 dotnet_diagnostic.IDE0306.severity = none
+
+# Remove unused import
+dotnet_diagnostic.IDE0005.severity = warning
